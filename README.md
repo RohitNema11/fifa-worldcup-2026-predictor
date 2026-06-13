@@ -1,0 +1,1 @@
+# fifa-worldcup-2026-predictor
